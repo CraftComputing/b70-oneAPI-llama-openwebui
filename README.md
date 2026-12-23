@@ -21,9 +21,9 @@ PPA Support: software-properties-common\
 Python, uv, venv\
 
 # What it runs
-llama.cpp, bind to 0.0.0.0:8000
-open-webui, bind to 0.0.0.0:3000
+llama.cpp, bind to 0.0.0.0:8000\
+open-webui, bind to 0.0.0.0:3000\
 
-Both run as systemd services, and auto-start at boot.
+Both run as systemd services, and auto-start at boot.\
 
-Script also automatically downloads Qwen4-35B-A3B, adds it to llama.cpp, and adds llama as a backend provider for Open-WebUI.
+Script also automatically downloads Qwen4-35B-A3B, adds it to llama.cpp, and adds llama as a backend provider for Open-WebUI.\
