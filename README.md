@@ -35,5 +35,5 @@ Download `b70-install.sh` on an Ubuntu 26.04 PC (Server or Desktop).
 
 Run `./b70-install.sh` with sudo to install.
 
---- OPTIONAL ---
+--- OPTIONAL ---\
 If you are installing with an Intel ARC B-Series GPU, run `./b70-install.sh --with-oneapi` to install Intel oneAPI alongside the other software packages.
